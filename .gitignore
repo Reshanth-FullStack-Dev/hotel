@@ -1,0 +1,5 @@
+.env
+bot.log
+debug.log
+override.json
+node_modules/
